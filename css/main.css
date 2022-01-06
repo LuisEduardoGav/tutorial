@@ -1,0 +1,23 @@
+/* Aqui van los comentarios que yo quiera */
+.clase-roja { 
+    color: red;  
+}
+
+/* el selector apunta al elemento/etiqueta ul*/
+ul, ol {
+    font-style: italic;
+}
+/* selector por id */
+#ol_ordenada {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+}
+
+a:hover {
+    color:yellowgreen;
+}
+
+.divs {
+    border: 1px solid blue;
+    padding: 5px;
+    margin: 10px;
+}
